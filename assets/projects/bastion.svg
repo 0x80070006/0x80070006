@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="240" viewBox="0 0 800 240" role="img" aria-label="Bastion">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070d"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
+<radialGradient id="g1" cx=".86" cy=".35" r=".55"><stop offset="0" stop-color="#3ddc97" stop-opacity=".42"/><stop offset="1" stop-color="#3ddc97" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx=".98" cy="1" r=".6"><stop offset="0" stop-color="#1fa36b" stop-opacity=".30"/><stop offset="1" stop-color="#1fa36b" stop-opacity="0"/></radialGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3ddc97"/><stop offset="1" stop-color="#1fa36b"/></linearGradient>
+<clipPath id="tile"><rect x="590" y="40" width="160" height="160" rx="36"/></clipPath>
+</defs>
+<rect x=".5" y=".5" width="799" height="239" rx="22" fill="url(#bg)" stroke="#3ddc97" stroke-opacity=".45"/>
+<rect x=".5" y=".5" width="799" height="239" rx="22" fill="url(#g1)"/>
+<rect x=".5" y=".5" width="799" height="239" rx="22" fill="url(#g2)"/>
+<rect x="585" y="35" width="170" height="170" rx="40" fill="#05070d" fill-opacity=".55" stroke="#3ddc97" stroke-opacity=".35"/>
+<image x="590" y="40" width="160" height="160" clip-path="url(#tile)" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPgogIDxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjQiIGZpbGw9IiMwQjBFMTEiLz4KICA8cGF0aCBkPSJNNDg0LjczLDI1OC45NiBMNDg2LjI5LDM0NC42OCBMMzExLjc0LDQ1MC42NSBMMjYzLjQzLDQzNi42MiBMMjIxLjM1LDQyNC4xNiBMMjE5Ljc5LDQxOS40OCBaIE01MzcuNzEsMjU4Ljk2IEw4MDcuMzIsNDIxLjA0IEw3NjUuMjUsNDM1LjA2IEw3MTIuMjYsNDUwLjY1IEw1MzcuNzEsMzQ0LjY4IFogTTIxMiw0NjcuNzkgTDMwOC42Miw1MDIuMDggTDM3OC43NSw2NjIuNiBMMzUyLjI2LDcwMy4xMiBMMzMwLjQ0LDczMi43MyBaIE04MTIsNDY3Ljc5IEw2OTMuNTYsNzM0LjI5IEw2NzMuMyw3MDQuNjggTDY0Ni44MSw2NjEuMDQgTDcxNS4zOCw1MDIuMDggWiBNNTExLjIyLDY1Ni4zNiBMNjEwLjk2LDY4OS4wOSBMNjYyLjM5LDc3OS40OCBMNTEyLjc4LDczNC4yOSBMMzYxLjYxLDc4MS4wNCBMNDExLjQ4LDY5MC42NSBaIiBmaWxsPSIjM0REQzk3Ii8+Cjwvc3ZnPgo=" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPgogIDxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJ4PSIyMjQiIGZpbGw9IiMwQjBFMTEiLz4KICA8cGF0aCBkPSJNNDg0LjczLDI1OC45NiBMNDg2LjI5LDM0NC42OCBMMzExLjc0LDQ1MC42NSBMMjYzLjQzLDQzNi42MiBMMjIxLjM1LDQyNC4xNiBMMjE5Ljc5LDQxOS40OCBaIE01MzcuNzEsMjU4Ljk2IEw4MDcuMzIsNDIxLjA0IEw3NjUuMjUsNDM1LjA2IEw3MTIuMjYsNDUwLjY1IEw1MzcuNzEsMzQ0LjY4IFogTTIxMiw0NjcuNzkgTDMwOC42Miw1MDIuMDggTDM3OC43NSw2NjIuNiBMMzUyLjI2LDcwMy4xMiBMMzMwLjQ0LDczMi43MyBaIE04MTIsNDY3Ljc5IEw2OTMuNTYsNzM0LjI5IEw2NzMuMyw3MDQuNjggTDY0Ni44MSw2NjEuMDQgTDcxNS4zOCw1MDIuMDggWiBNNTExLjIyLDY1Ni4zNiBMNjEwLjk2LDY4OS4wOSBMNjYyLjM5LDc3OS40OCBMNTEyLjc4LDczNC4yOSBMMzYxLjYxLDc4MS4wNCBMNDExLjQ4LDY5MC42NSBaIiBmaWxsPSIjM0REQzk3Ii8+Cjwvc3ZnPgo="/>
+<text x="44" y="96" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="url(#ac)" letter-spacing="-.5">Bastion</text>
+<text x="46" y="136" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#e2e8f0">Anti-perte et anti-vol Android,</text>
+<text x="46" y="162" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#e2e8f0">chiffré de bout en bout, sans Google</text>
+<rect x="46" y="188" width="46" height="3" rx="1.5" fill="url(#ac)"/>
+<text x="46" y="214" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8" letter-spacing=".5">Rust · GrapheneOS · Auto-hébergé</text>
+</svg>

@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="0x80070006">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#151033"/></linearGradient>
-<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f2a541"/></linearGradient>
-<radialGradient id="g1" cx=".15" cy=".2" r=".6"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".35"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
-<radialGradient id="g2" cx=".9" cy=".9" r=".6"><stop offset="0" stop-color="#f2a541" stop-opacity=".30"/><stop offset="1" stop-color="#f2a541" stop-opacity="0"/></radialGradient>
-<radialGradient id="g3" cx=".6" cy=".1" r=".5"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".30"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030509"/><stop offset="1" stop-color="#0b1a3a"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60a5fa"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<radialGradient id="g1" cx=".85" cy=".1" r=".6"><stop offset="0" stop-color="#2563eb" stop-opacity=".5"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx=".05" cy="1" r=".5"><stop offset="0" stop-color="#0ea5e9" stop-opacity=".28"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="1200" height="260" rx="20" fill="url(#bg)"/>
-<rect width="1200" height="260" rx="20" fill="url(#g1)"/><rect width="1200" height="260" rx="20" fill="url(#g2)"/><rect width="1200" height="260" rx="20" fill="url(#g3)"/>
+<rect width="1200" height="260" rx="20" fill="url(#g1)"/><rect width="1200" height="260" rx="20" fill="url(#g2)"/>
+<g stroke="#3b82f6" stroke-opacity=".12" stroke-width="1"><line x1="0" y1="0" x2="0" y2="260"/><line x1="60" y1="0" x2="60" y2="260"/><line x1="120" y1="0" x2="120" y2="260"/><line x1="180" y1="0" x2="180" y2="260"/><line x1="240" y1="0" x2="240" y2="260"/><line x1="300" y1="0" x2="300" y2="260"/><line x1="360" y1="0" x2="360" y2="260"/><line x1="420" y1="0" x2="420" y2="260"/><line x1="480" y1="0" x2="480" y2="260"/><line x1="540" y1="0" x2="540" y2="260"/><line x1="600" y1="0" x2="600" y2="260"/><line x1="660" y1="0" x2="660" y2="260"/><line x1="720" y1="0" x2="720" y2="260"/><line x1="780" y1="0" x2="780" y2="260"/><line x1="840" y1="0" x2="840" y2="260"/><line x1="900" y1="0" x2="900" y2="260"/><line x1="960" y1="0" x2="960" y2="260"/><line x1="1020" y1="0" x2="1020" y2="260"/><line x1="1080" y1="0" x2="1080" y2="260"/><line x1="1140" y1="0" x2="1140" y2="260"/><line x1="1200" y1="0" x2="1200" y2="260"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/></g>
 <text x="70" y="125" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="76" font-weight="800" fill="url(#ac)" letter-spacing="-1">0x80070006</text>
-<text x="74" y="172" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#e6eaed">Des applis libres, privées et hors ligne.</text>
-<text x="74" y="208" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#9aa6b0">Android · Windows · Rust · Raspberry Pi</text>
+<text x="74" y="172" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#e2e8f0">Des applis libres, privées et hors ligne.</text>
+<text x="74" y="208" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#94a3b8">Android · Windows · Rust · Raspberry Pi · Infra</text>
 <rect x="70" y="228" width="120" height="4" rx="2" fill="url(#ac)"/>
 </svg>
