@@ -1,0 +1,31 @@
+name: Ville des contributions
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # chaque jour vers 5 h (Paris)
+  workflow_dispatch:
+  push:
+    paths: ["scripts/city.mjs", ".github/workflows/city.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  city:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Générer la ville
+        run: node scripts/city.mjs ${{ github.repository_owner }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.CITY_TOKEN || secrets.GITHUB_TOKEN }}
+      - name: Publier si elle a changé
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/city-*.svg
+          git diff --cached --quiet || git commit -m "chore: mise à jour de la ville des contributions"
+          git push
