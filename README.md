@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/galaxy.svg" alt="Galaxie de dépôts : chaque astre est un dépôt public" width="100%"></p>
 
-<p align="center"><b>7</b> dépôts publics, <b>8</b> étoiles, <b>132</b> contributions sur les 12 derniers mois, une série record de <b>4</b> jours et <b>1</b> abonnés.</p>
+<p align="center"><b>7</b> dépôts publics, <b>8</b> étoiles, <b>133</b> contributions sur les 12 derniers mois, une série record de <b>4</b> jours et <b>1</b> abonnés.</p>
 
 ## Étoiles les plus brillantes
 
