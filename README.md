@@ -1,5 +1,12 @@
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
+    <img src="assets/name-light.svg" alt="0x80070006" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
     <img src="assets/city-light.svg" alt="Ville en 3D de mes contributions GitHub de l'année" width="100%">
   </picture>

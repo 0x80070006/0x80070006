@@ -103,6 +103,31 @@ function svg(t) {
 </svg>`;
 }
 
+// Nom en relief, extrudé dans la même direction que les immeubles de la ville.
+function nameSvg(t, dark) {
+  const mono = "Consolas, Menlo, SFMono-Regular, monospace";
+  const depth = 14;
+  const side = dark ? ["#1B329C", "#2440C7"] : ["#9EAEF0", "#C3CEFF"];
+  const word = (fill0x, fillRest) =>
+    `<tspan fill="${fill0x}">0x</tspan><tspan fill="${fillRest}">${LOGIN.replace(/^0x/, "")}</tspan>`;
+  const layers = [];
+  for (let i = depth; i >= 1; i--) {
+    const c = i > depth / 2 ? side[0] : side[1];
+    layers.push(`<text x="${640 + i * 0.9}" y="${150 + i * 1.1}">${word(c, c)}</text>`);
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 240" width="1280" height="240" role="img" aria-label="${LOGIN}">
+<title>${LOGIN}</title>
+<g font-family="${mono}" font-size="132" font-weight="700" text-anchor="middle" letter-spacing="4">
+${layers.join("\n")}
+<text x="640" y="150">${word(t.accent, t.text)}</text>
+</g>
+<text x="640" y="214" text-anchor="middle" font-family="${mono}" font-size="20" letter-spacing="6" fill="${t.muted}">ERROR_INVALID_HANDLE · APPLIS LIBRES, PRIVÉES, HORS LIGNE</text>
+</svg>`;
+}
+
 mkdirSync("assets", { recursive: true });
-for (const [name, t] of Object.entries(THEMES)) writeFileSync(`assets/city-${name}.svg`, svg(t));
+for (const [name, t] of Object.entries(THEMES)) {
+  writeFileSync(`assets/city-${name}.svg`, svg(t));
+  writeFileSync(`assets/name-${name}.svg`, nameSvg(t, name === "dark"));
+}
 console.log(`${LOGIN} ${year} : ${cal.totalContributions} contributions, ${active} jours actifs, record ${best.n} le ${best.date}, ${weeks} semaines`);
