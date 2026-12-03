@@ -18,7 +18,7 @@
   <circle cx="544" cy="26" r="4" fill="#4ADE80"/>
   <text x="22" y="64" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="20" font-weight="700" fill="#FFFFFF">bastion</text>
   <text x="22" y="92" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="14" fill="#B7BEE0">Anti-loss / anti-theft protection for Android</text><text x="22" y="112" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="14" fill="#B7BEE0">&amp; GrapheneOS: E2E-encrypted, self-hosted…</text><g transform="translate(22 138)"><rect width="71.80000000000001" height="22" rx="11" fill="#161C3A" stroke="#2E3768"/><text x="35.900000000000006" y="15" text-anchor="middle" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="11.5" fill="#A9B4F0">android</text></g><g transform="translate(101.80000000000001 138)"><rect width="94" height="22" rx="11" fill="#161C3A" stroke="#2E3768"/><text x="47" y="15" text-anchor="middle" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="11.5" fill="#A9B4F0">anti-theft</text></g><g transform="translate(203.8 138)"><rect width="175.4" height="22" rx="11" fill="#161C3A" stroke="#2E3768"/><text x="87.7" y="15" text-anchor="middle" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="11.5" fill="#A9B4F0">end-to-end-encryption</text></g>
-  <text x="22" y="184" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="12" fill="#7E87B5"><tspan fill="#FFD27A">★</tspan> 2   mis à jour aujourd'hui</text>
+  <text x="22" y="184" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="12" fill="#7E87B5"><tspan fill="#FFD27A">★</tspan> 2   mis à jour hier</text>
   <g transform="translate(498 96)">
     <circle r="30" fill="none" stroke="#1E2650" stroke-width="7"/>
     <circle r="30" fill="none" stroke="#dea584" stroke-width="7" stroke-linecap="round" stroke-dasharray="77.3 188.5" transform="rotate(-90)"/>
@@ -32,7 +32,7 @@
   <circle cx="544" cy="26" r="4" fill="#4ADE80"/>
   <text x="22" y="64" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="20" font-weight="700" fill="#FFFFFF">bundle-sms-appel-contacts</text>
   <text x="22" y="92" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="14" fill="#B7BEE0">Trois applis Android (SMS, Appel, Contacts)</text><text x="22" y="112" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="14" fill="#B7BEE0">qui fonctionnent comme une seule : même…</text>
-  <text x="22" y="184" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="12" fill="#7E87B5"><tspan fill="#FFD27A">★</tspan> 1   mis à jour il y a 2 j</text>
+  <text x="22" y="184" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="12" fill="#7E87B5"><tspan fill="#FFD27A">★</tspan> 1   mis à jour il y a 3 j</text>
   <g transform="translate(498 96)">
     <circle r="30" fill="none" stroke="#1E2650" stroke-width="7"/>
     <circle r="30" fill="none" stroke="#A97BFF" stroke-width="7" stroke-linecap="round" stroke-dasharray="111.2 188.5" transform="rotate(-90)"/>
@@ -46,7 +46,7 @@
   <circle cx="544" cy="26" r="4" fill="#4ADE80"/>
   <text x="22" y="64" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="20" font-weight="700" fill="#FFFFFF">RaspyTV</text>
   <text x="22" y="92" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="14" fill="#B7BEE0">Interface Smart TV Electron pour Raspberry Pi</text><text x="22" y="112" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="14" fill="#B7BEE0">: Jellyfin, streaming, jeux Moonlight, kiosque…</text><g transform="translate(22 138)"><rect width="79.2" height="22" rx="11" fill="#161C3A" stroke="#2E3768"/><text x="39.6" y="15" text-anchor="middle" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="11.5" fill="#A9B4F0">electron</text></g><g transform="translate(109.2 138)"><rect width="79.2" height="22" rx="11" fill="#161C3A" stroke="#2E3768"/><text x="39.6" y="15" text-anchor="middle" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="11.5" fill="#A9B4F0">jellyfin</text></g><g transform="translate(196.4 138)"><rect width="57" height="22" rx="11" fill="#161C3A" stroke="#2E3768"/><text x="28.5" y="15" text-anchor="middle" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="11.5" fill="#A9B4F0">kiosk</text></g>
-  <text x="22" y="184" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="12" fill="#7E87B5"><tspan fill="#FFD27A">★</tspan> 1   mis à jour il y a 2 j</text>
+  <text x="22" y="184" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="12" fill="#7E87B5"><tspan fill="#FFD27A">★</tspan> 1   mis à jour il y a 3 j</text>
   <g transform="translate(498 96)">
     <circle r="30" fill="none" stroke="#1E2650" stroke-width="7"/>
     <circle r="30" fill="none" stroke="#f1e05a" stroke-width="7" stroke-linecap="round" stroke-dasharray="139.5 188.5" transform="rotate(-90)"/>
@@ -60,7 +60,7 @@
   <circle cx="544" cy="26" r="4" fill="#4ADE80"/>
   <text x="22" y="64" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="20" font-weight="700" fill="#FFFFFF">TelecomHand</text>
   <text x="22" y="92" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="14" fill="#B7BEE0">Télécommande Android et agents</text><text x="22" y="112" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="14" fill="#B7BEE0">Windows/Raspberry Pi pour réseau privé.</text><g transform="translate(22 138)"><rect width="71.80000000000001" height="22" rx="11" fill="#161C3A" stroke="#2E3768"/><text x="35.900000000000006" y="15" text-anchor="middle" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="11.5" fill="#A9B4F0">android</text></g><g transform="translate(101.80000000000001 138)"><rect width="64.4" height="22" rx="11" fill="#161C3A" stroke="#2E3768"/><text x="32.2" y="15" text-anchor="middle" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="11.5" fill="#A9B4F0">kotlin</text></g><g transform="translate(174.20000000000002 138)"><rect width="108.80000000000001" height="22" rx="11" fill="#161C3A" stroke="#2E3768"/><text x="54.400000000000006" y="15" text-anchor="middle" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="11.5" fill="#A9B4F0">raspberry-pi</text></g>
-  <text x="22" y="184" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="12" fill="#7E87B5"><tspan fill="#FFD27A">★</tspan> 1   mis à jour il y a 2 j</text>
+  <text x="22" y="184" font-family="Consolas, Menlo, SFMono-Regular, monospace" font-size="12" fill="#7E87B5"><tspan fill="#FFD27A">★</tspan> 1   mis à jour il y a 3 j</text>
   <g transform="translate(498 96)">
     <circle r="30" fill="none" stroke="#1E2650" stroke-width="7"/>
     <circle r="30" fill="none" stroke="#A97BFF" stroke-width="7" stroke-linecap="round" stroke-dasharray="94.2 188.5" transform="rotate(-90)"/>
